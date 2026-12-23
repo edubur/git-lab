@@ -4,3 +4,7 @@ body {
   padding: 1rem;
   font-family: system-ui, sans-serif;
 }
+
+footer {
+  border-top: 2px solid black;
+}
